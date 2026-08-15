@@ -1,7 +1,6 @@
 ## Olá me chamo Jamilly!
 
-- Estudante de Front-end
-- Aprendendo HTML, CSS e JavaScript
+- Estudante de Java
 
  "Em evolução constante"
 
