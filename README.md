@@ -46,31 +46,26 @@ Gosto de transformar ideias em experiências digitais úteis, acessíveis e bem 
 
 <div align="center">
 
-<table>
-  <tr>
-    <th>Front-end</th>
-    <th>Back-end</th>
-    <th>Banco de dados</th>
-    <th>Cloud e ferramentas</th>
-  </tr>
-  <tr>
-    <td align="center" valign="middle">
-      <img src="https://skillicons.dev/icons?i=html,css,js,react&theme=dark" alt="HTML, CSS, JavaScript e React">
-    </td>
-    <td align="center" valign="middle">
-      <img src="https://skillicons.dev/icons?i=java&theme=dark" alt="Java">
-    </td>
-    <td align="center" valign="middle">
-      <img src="https://skillicons.dev/icons?i=mysql&theme=dark" alt="MySQL">
-    </td>
-    <td align="center" valign="middle">
-      <img src="https://skillicons.dev/icons?i=aws,git,github,vscode,figma&theme=dark" alt="AWS, Git, GitHub, VS Code e Figma">
-    </td>
-  </tr>
-</table>
+| Front-end | Back-end | Banco de dados | Cloud e ferramentas |
+|:---:|:---:|:---:|:---:|
+| <img height="40" src="https://skillicons.dev/icons?i=html,css,js,react&perline=4"/> | <img height="40" src="https://skillicons.dev/icons?i=java,spring&perline=2"/> | <img height="40" src="https://skillicons.dev/icons?i=mysql"/> | <img height="40" src="https://skillicons.dev/icons?i=aws,docker,git,github,vscode,figma&perline=6"/> |
 
 </div>
 
+## 📚 Atualmente estudando
+
+<div align="center">
+
+| Tecnologia | Foco |
+|:---:|:---|
+| ☕ **Java** | Orientação a objetos, boas práticas e APIs REST |
+| 🌱 **Spring Boot** | Construção de APIs e integração com banco de dados |
+| ⚛️ **React** | Interfaces e aplicações Web |
+| 🗄️ **MySQL** | Modelagem de dados e consultas SQL |
+| ☁️ **AWS** | Computação em nuvem e infraestrutura |
+| 🌎 **Inglês** | Leitura técnica e comunicação |
+
+</div>
 
 ---
 
