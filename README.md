@@ -143,11 +143,16 @@ Tenho interesse em oportunidades de estágio e posições júnior, ambientes col
   <a href="https://github.com/milly-m-dev">
     <img src="https://img.shields.io/badge/GitHub-24143D?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
   </a>
-  <a href="https://github.com/milly-m-dev?tab=repositories">
-    <img src="https://img.shields.io/badge/Meus%20projetos-6F42C1?style=for-the-badge&logo=github&logoColor=white" alt="Projetos">
+  <a href="https://www.linkedin.com/in/jamillymoreira/">
+    <img src="https://img.shields.io/badge/LinkedIn-6F42C1?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+  </a>
+  <a href="mailto:jamillymoreira963@gmail.com">
+    <img src="https://img.shields.io/badge/E--mail-8B6BBE?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail">
   </a>
 
   <br><br>
+
+  <p><b>E-mail:</b> jamillymoreira963@gmail.com</p>
 
   <i>“Grandes ideias ganham forma quando a criatividade encontra o código.”</i>
 
