@@ -46,37 +46,31 @@ Gosto de transformar ideias em experiências digitais úteis, acessíveis e bem 
 
 <div align="center">
 
-  <strong>Front-end</strong>
-  <br><br>
-  <img src="https://skillicons.dev/icons?i=html,css,js,react&theme=dark" alt="HTML, CSS, JavaScript e React">
-
-  <br><br>
-
-  <strong>Back-end e programação</strong>
-  <br><br>
-  <img src="https://skillicons.dev/icons?i=java&theme=dark" alt="Java">
-
-  <br><br>
-
-  <strong>Banco de dados, cloud, ferramentas e design</strong>
-  <br><br>
-  <img src="https://skillicons.dev/icons?i=mysql,aws,git,github,figma,vscode&theme=dark" alt="MySQL, AWS, Git, GitHub, Figma e VS Code">
-
-</div>
-
-<div align="center">
-
-| **Área** | **Conhecimentos** |
-|:---:|:---:|
-| Front-end | HTML5 · CSS3 · JavaScript · React |
-| Back-end | Java · Fundamentos de programação orientada a objetos |
-| Banco de dados | SQL · Fundamentos de banco de dados relacional |
-| Cloud | AWS |
-| Design | Figma · UI/UX · Princípios de acessibilidade |
-| Ferramentas | Git · GitHub · VS Code |
-| Métodos de trabalho | Scrum · Colaboração · Organização de projetos |
+<table>
+  <tr>
+    <th>Front-end</th>
+    <th>Back-end</th>
+    <th>Banco de dados</th>
+    <th>Cloud e ferramentas</th>
+  </tr>
+  <tr>
+    <td align="center" valign="middle">
+      <img src="https://skillicons.dev/icons?i=html,css,js,react&theme=dark" alt="HTML, CSS, JavaScript e React">
+    </td>
+    <td align="center" valign="middle">
+      <img src="https://skillicons.dev/icons?i=java&theme=dark" alt="Java">
+    </td>
+    <td align="center" valign="middle">
+      <img src="https://skillicons.dev/icons?i=mysql&theme=dark" alt="MySQL">
+    </td>
+    <td align="center" valign="middle">
+      <img src="https://skillicons.dev/icons?i=aws,git,github,vscode,figma&theme=dark" alt="AWS, Git, GitHub, VS Code e Figma">
+    </td>
+  </tr>
+</table>
 
 </div>
+
 
 ---
 
