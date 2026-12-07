@@ -7,7 +7,7 @@
 
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:24143D,45:56318A,100:9B7BD1&height=190&section=header&text=Milly%20Dev&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=Criatividade%20que%20constr%C3%B3i.&descAlignY=60&descSize=18" width="100%" alt="Milly Dev — Criatividade que constrói">
 
-  <h2>Olá, mundo! Eu sou a Milly 👋</h2>
+  <h2>Olá, mundo! Eu sou a Jamilly ⭐</h2>
   <h3>Desenvolvedora | Full Stack</h3>
 
   <p>
