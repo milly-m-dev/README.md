@@ -108,22 +108,6 @@ Exercícios e atividades de HTML, CSS e JavaScript realizados durante os estudos
 
 ---
 
-## 📊 Meu GitHub
-
-<div align="center">
-
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=milly-m-dev&show_icons=true&hide_border=true&bg_color=24143D&title_color=C7A8F5&icon_color=A98AE8&text_color=F3EDFC&rank_icon=github&include_all_commits=true" alt="Estatísticas do GitHub">
-
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=milly-m-dev&layout=compact&hide_border=true&bg_color=24143D&title_color=C7A8F5&text_color=F3EDFC" alt="Linguagens mais utilizadas">
-
-  <br>
-
-  <img src="https://streak-stats.demolab.com?user=milly-m-dev&hide_border=true&background=24143D&ring=A98AE8&fire=C7A8F5&currStreakLabel=C7A8F5&sideLabels=F3EDFC&dates=B9A8D2&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="Sequência de contribuições">
-
-</div>
-
----
-
 ## 🎓 Formação e aprendizado
 
 - **Instituto PROA** — Formação em Desenvolvimento Web Java (2026).
