@@ -46,32 +46,37 @@ Gosto de transformar ideias em experiências digitais úteis, acessíveis e bem 
 
 <div align="center">
 
-  **Front-end**
-  <br>
+  <strong>Front-end</strong>
+  <br><br>
   <img src="https://skillicons.dev/icons?i=html,css,js,react&theme=dark" alt="HTML, CSS, JavaScript e React">
 
   <br><br>
 
-  **Back-end e programação**
-  <br>
+  <strong>Back-end e programação</strong>
+  <br><br>
   <img src="https://skillicons.dev/icons?i=java&theme=dark" alt="Java">
 
   <br><br>
 
-  **Banco de dados, ferramentas e design**
-  <br>
-  <img src="https://skillicons.dev/icons?i=mysql,git,github,figma,vscode&theme=dark" alt="MySQL, Git, GitHub, Figma e VS Code">
+  <strong>Banco de dados, cloud, ferramentas e design</strong>
+  <br><br>
+  <img src="https://skillicons.dev/icons?i=mysql,aws,git,github,figma,vscode&theme=dark" alt="MySQL, AWS, Git, GitHub, Figma e VS Code">
 
 </div>
 
-| Área | Conhecimentos |
-|---|---|
-| Front-end | HTML5, CSS3, JavaScript e React |
-| Back-end | Java e fundamentos de programação orientada a objetos |
-| Banco de dados | SQL e fundamentos de banco de dados relacional |
-| Design | Figma, UI/UX e princípios de acessibilidade |
-| Ferramentas | Git, GitHub e VS Code |
-| Métodos de trabalho | Scrum, colaboração e organização de projetos |
+<div align="center">
+
+| **Área** | **Conhecimentos** |
+|:---:|:---:|
+| Front-end | HTML5 · CSS3 · JavaScript · React |
+| Back-end | Java · Fundamentos de programação orientada a objetos |
+| Banco de dados | SQL · Fundamentos de banco de dados relacional |
+| Cloud | AWS |
+| Design | Figma · UI/UX · Princípios de acessibilidade |
+| Ferramentas | Git · GitHub · VS Code |
+| Métodos de trabalho | Scrum · Colaboração · Organização de projetos |
+
+</div>
 
 ---
 
